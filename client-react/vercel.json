@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://pakur-geotagging-api.onrender.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://pakur-geotagging-api.onrender.com/uploads/:path*" }
+  ]
+}
