@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# secrets & local data
+server/data/jwt-secret.txt
+server/data/*.db
+server/uploads/*
+!server/uploads/.gitkeep
+
+.claude/settings.local.json
