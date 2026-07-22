@@ -82,6 +82,7 @@ function seedOfficials() {
   db.prepare("UPDATE officials SET role = 'Admin', display_name = 'System Administrator' WHERE official_id = 'PAK-ADMIN-001' AND role IN ('DistrictAdmin', 'DC')").run();
 
   const seeds = [
+    ['PAK-ADMIN-001', 'System Administrator', 'Admin', ''],
     ['PAK-DC-001', 'District Collector, Pakur', 'DC', ''],
     ['PAK-RCD-001', 'Executive Engineer, RCD Pakur', 'RCD', ''],
     ['PAK-BLK-PAKUR', 'Block Officer, Pakur', 'BlockOfficer', 'Pakur'],
